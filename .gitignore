@@ -1,0 +1,10 @@
+# secrets & runtime state — NEVER commit these
+secret
+state.json
+.msmtprc
+*.log
+
+# python
+__pycache__/
+*.pyc
+*.pyo
